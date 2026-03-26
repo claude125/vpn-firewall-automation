@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=32&pause=99999&color=00E5FF&center=true&vCenter=true&width=800&height=80&lines=🔒+VPN+%26+Firewall+Automation+Framework" alt="title" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&pause=99999&color=7d8590&center=true&vCenter=true&width=800&height=35&lines=Automated+VPN+Provisioning+%7C+Firewall+Auditing+%7C+PCAP+Traffic+Validation" alt="subtitle" />
 
@@ -509,6 +508,3 @@ wireshark captures/suspicious_flows.pcap
 
 ---
 
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE) for details.
